@@ -1,7 +1,6 @@
 =Jpcsp=
 
-Jpcsp is the most advanced PlayStation Portable emulator, allowing you to
-play your PSP games on a PC.<br>
+Jpcsp is the most advanced PlayStation Portable emulator, allowing you to play your PSP games on a PC.  
 Jpcsp has been started in July 2008 and is developed by a small but active team.
 
 Even though Jpcsp is written in Java, it can already reach 100% PSP speed on a lot of commercial games... and the emulator performance is constantly increasing.
@@ -15,30 +14,30 @@ The project is still a beta release, but currently more than 750 games are alrea
 Video and Audio are supported on all platforms by using Java versions of the decoders.
 
 
-==System Requirements==
-===Minimum===
+##System Requirements
+###Minimum
   * Windows 32bit or 64bit / Linux 32bit or 64bit / Mac OSX
   * CPU: Pentium 4 and up
   * GPU: Any graphic card supporting OpenGL 2.0 and up
   * 1GB RAM
 
 
-===Recommended===
+###Recommended
   * Windows Vista / Windows 7 (use Jpcsp 32bit even on 64bit OS to have sound and video support)
   * CPU: Dual core @ 2.5 GHz
   * GPU: Always install the latest drivers
   * 2GB RAM or more
 
-==Releases==
+##Releases
 Latest official version: 0.7<br>
 Based on r3262 June 28 2013
 
 Official recent SVN builds can be found at http://buildbot.orphis.net/jpcsp/
 
-==C port==
+##C port
 Early c port can be found <a href="https://github.com/georgemoralis/jpcsp2c">here</a>
 
-==Links==
+##Links
 Other PSP emulators: <br>
 http://code.google.com/p/pspemu/ <br>
 http://code.google.com/p/emu-sam/ <br>
@@ -49,7 +48,7 @@ http://code.google.com/p/yaupspe/ <br>
 http://www.pspe4all.com/ <br>
 http://www.ppsspp.org/ <br>
 
-==Source code statistics==
+##Source code statistics
 
 <wiki:gadget url="http://www.ohloh.net/p/20719/widgets/project_users_logo.xml" height="43" border="0"/>
 
