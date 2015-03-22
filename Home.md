@@ -52,6 +52,6 @@ http://www.ppsspp.org/ <br>
 
 <wiki:gadget url="http://www.ohloh.net/p/20719/widgets/project_users_logo.xml" height="43" border="0"/>
 
-<wiki:gadget url="http://www.ohloh.net/p/20719/widgets/project_basic_stats.xml" width="350" height="210" border="1"/>
+<script type="text/javascript" src="http://www.openhub.net/p/20719/widgets/project_basic_stats.js"></script>
 
 <wiki:gadget url="http://www.ohloh.net/p/20719/widgets/project_languages.xml" border="1" width="350" height="200"/>
