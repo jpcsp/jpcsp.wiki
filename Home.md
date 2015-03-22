@@ -38,20 +38,12 @@ Official recent SVN builds can be found at http://buildbot.orphis.net/jpcsp/
 Early c port can be found <a href="https://github.com/georgemoralis/jpcsp2c">here</a>
 
 ##Links
-Other PSP emulators: <br>
-http://code.google.com/p/pspemu/ <br>
-http://code.google.com/p/emu-sam/ <br>
-http://code.google.com/p/pcsp/ <br>
-http://code.google.com/p/pspplayer/ <br>
-http://code.google.com/p/mfzpsp/ <br>
-http://code.google.com/p/yaupspe/ <br>
-http://www.pspe4all.com/ <br>
-http://www.ppsspp.org/ <br>
-
-##Source code statistics
-
-<wiki:gadget url="http://www.ohloh.net/p/20719/widgets/project_users_logo.xml" height="43" border="0"/>
-
-<script type="text/javascript" src="http://www.openhub.net/p/20719/widgets/project_basic_stats.js"></script>
-
-<wiki:gadget url="http://www.ohloh.net/p/20719/widgets/project_languages.xml" border="1" width="350" height="200"/>
+Other PSP emulators:  
+http://code.google.com/p/pspemu/  
+http://code.google.com/p/emu-sam/  
+http://code.google.com/p/pcsp/  
+http://code.google.com/p/pspplayer/  
+http://code.google.com/p/mfzpsp/  
+http://code.google.com/p/yaupspe/  
+http://www.pspe4all.com/  
+http://www.ppsspp.org/  
