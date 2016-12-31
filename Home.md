@@ -32,10 +32,7 @@ Video and Audio are supported on all platforms by using Java versions of the dec
 Latest official version: 0.7<br>
 Based on r3262 June 28 2013
 
-Official recent SVN builds can be found at http://buildbot.orphis.net/jpcsp/
-
-##C port
-Early c port can be found <a href="https://github.com/georgemoralis/jpcsp2c">here</a>
+Official recent builds can be found at http://www.emunewz.net/forum/forumdisplay.php?fid=204
 
 ##Links
 Other PSP emulators:  
