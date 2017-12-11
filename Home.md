@@ -28,6 +28,7 @@ Video and Audio are supported on all platforms by using Java versions of the dec
   * CPU: Dual core @ 2.5 GHz
   * GPU: Always install the latest drivers
   * 2GB RAM or more
+  * Java Version 8
 
 ## Releases
 Official recent builds can be found at http://www.emunewz.net/forum/forumdisplay.php?fid=204
