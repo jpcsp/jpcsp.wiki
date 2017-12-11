@@ -1,4 +1,4 @@
-#Jpcsp
+# Jpcsp
 
 Jpcsp is the most advanced PlayStation Portable emulator, allowing you to play your PSP games on a PC.  
 Jpcsp has been started in July 2008 and is developed by a small but active team.
@@ -14,8 +14,8 @@ The project is still a beta release, but currently more than 750 games are alrea
 Video and Audio are supported on all platforms by using Java versions of the decoders.
 
 
-##System Requirements
-###Minimum
+## System Requirements
+### Minimum
   * Windows 32bit or 64bit / Linux 32bit or 64bit / Mac OSX
   * CPU: Pentium 4 and up
   * GPU: Any graphic card supporting OpenGL 2.0 and up
@@ -23,16 +23,16 @@ Video and Audio are supported on all platforms by using Java versions of the dec
   * Java Version 8
 
 
-###Recommended
+### Recommended
   * Windows Vista / Windows 7 (use Jpcsp 32bit even on 64bit OS to have sound and video support)
   * CPU: Dual core @ 2.5 GHz
   * GPU: Always install the latest drivers
   * 2GB RAM or more
 
-##Releases
+## Releases
 Official recent builds can be found at http://www.emunewz.net/forum/forumdisplay.php?fid=204
 
-##Links
+## Links
 Other PSP emulators:  
 http://code.google.com/p/pspemu/  
 http://code.google.com/p/emu-sam/  
