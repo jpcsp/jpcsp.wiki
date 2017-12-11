@@ -20,6 +20,7 @@ Video and Audio are supported on all platforms by using Java versions of the dec
   * CPU: Pentium 4 and up
   * GPU: Any graphic card supporting OpenGL 2.0 and up
   * 1GB RAM
+  * Java Version 8
 
 
 ###Recommended
@@ -29,9 +30,6 @@ Video and Audio are supported on all platforms by using Java versions of the dec
   * 2GB RAM or more
 
 ##Releases
-Latest official version: 0.7<br>
-Based on r3262 June 28 2013
-
 Official recent builds can be found at http://www.emunewz.net/forum/forumdisplay.php?fid=204
 
 ##Links
