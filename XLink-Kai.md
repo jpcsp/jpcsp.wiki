@@ -24,5 +24,7 @@ flash0/vsh/resource/*
 3. Start XLink Kai
 4. Start Jpcsp, in the Options / Settings / Network tab, select "XLink Kai support".
 
-Restrictions:
-* Some games are using a special Adhoc feature called GameMode (by using PSP calls to sceNetAdhocctlCreateEnterGameMode()). This feature is not yet supported, which means not all games will work properly.
+Connections to a real PSP, even to a PSP Vita, is possible through XLink Kai.
+
+Known restrictions:
+* Some games are using a special Adhoc feature called GameMode (by using PSP calls to sceNetAdhocctlCreateEnterGameMode()). This feature is not yet supported, which means not all games will work properly. This is planned for a later release.
