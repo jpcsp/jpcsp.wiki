@@ -22,7 +22,7 @@ flash0/vsh/resource/*
 ```
 2. Install and configure the latest XLink Kai version from [https://www.teamxlink.co.uk/](https://www.teamxlink.co.uk/)
 3. Start XLink Kai
+4. Start Jpcsp, in the Options / Settings / Network tab, select "XLink Kai support".
 
 Restrictions:
 * Some games are using a special Adhoc feature called GameMode (by using PSP calls to sceNetAdhocctlCreateEnterGameMode()). This feature is not yet supported, which means not all games will work properly.
-4. Start Jpcsp, in the Options / Settings / Network tab, select "XLink Kai support".
